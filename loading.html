@@ -1,0 +1,28 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <style>
+        .loading {
+            width: 500px;
+            height: 500px;
+            margin: 100px auto;
+            border-radius: 50%;
+            border: 50px solid #e0e0e0;      
+            border-top: 50px solid turquoise;
+            animation: spin 2s linear infinite;
+        }
+
+        @keyframes spin {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="loading"></div>
+</body>
+</html>
