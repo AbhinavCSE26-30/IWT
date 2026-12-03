@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            .box {
+                height: 750px;
+                width: 300px;
+                background-color: black;
+                margin: 100px auto;
+                border-radius: 15%;
+
+                display: flex;
+                flex-direction: column;
+                justify-content: space-evenly;
+            }
+
+            .rlight {
+                height: 200px;
+                width: 200px;
+                background-color: maroon;
+                margin: auto;
+                border-radius: 50%;
+                animation: red-seq 3s infinite;
+            }
+
+            .ylight {
+                height: 200px;
+                width: 200px;
+                background-color: darkgoldenrod;
+                margin: auto;
+                border-radius: 50%;
+                animation: yellow-seq 3s infinite;
+            }
+
+            .glight {
+                height: 200px;
+                width: 200px;
+                background-color: green;
+                margin: auto;
+                border-radius: 50%;
+                animation: green-seq 3s infinite;
+            }
+
+            @keyframes red-seq {
+                0%, 33% {
+                    background-color: red;
+                }
+                33.1%, 100% {
+                    background-color: maroon;
+                }
+            }
+
+            @keyframes yellow-seq {
+                0%, 33% {
+                    background-color: darkgoldenrod;
+                }
+                33.1%, 66% {
+                    background-color: yellow;
+                }
+                66.1%, 100% {
+                    background-color: darkgoldenrod;
+                }
+            }
+
+            @keyframes green-seq {
+                0%, 66% {
+                    background-color: green;
+                }
+                66.1%, 100% {
+                    background-color: greenyellow;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="box">
+            <div class="rlight"></div>
+            <div class="ylight"></div>
+            <div class="glight"></div>
+        </div>
+    </body>
+</html>
