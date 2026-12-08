@@ -1,0 +1,47 @@
+<!--
+
+The web operates on a division of labor known as the client–server architecture, a computing model in which user devices request files and services from centralized remote computers over a network. On the World Wide Web, this exchange relies on the Hypertext Transfer Protocol (HTTP), where a web browser acts as the client and a remote web server delivers the requested pages, media, and data.
+
+Core Components of Client–Server Architecture
+
+• The Client: A front-end application—most commonly a web browser like Google Chrome or Safari, or a dedicated mobile app—that initiates communication, requests resources, and renders the visual interface on the user's screen.
+• The Server: A dedicated, continuously running back-end computer that listens for incoming network connections, executes application logic, queries databases, and transmits the requested files back to the client.
+• The Network & HTTP: The underlying network infrastructure (typically the internet) carries data packets between machines, while HTTP or HTTPS (encrypted HTTP) enforces a standardized structure of Requests and Responses so both systems interpret messages identically.
+
+How the HTTP Request–Response Cycle Works
+
+1. Establishing a Connection: Entering a web address such as https://google.com into a browser prompts the client to translate the domain name into a numerical IP address via the Domain Name System (DNS), establishing a direct network connection to the host server.
+2. Transmitting the Request: The client sends a formatted plain-text message across the connection specifying what it needs:
+	• Method: The intended operation, such as GET to retrieve a resource or POST to submit data.
+	• Path & Headers: The target file path (for example, /index.html) paired with metadata detailing the client software (User-Agent) and accepted file formats.
+	• Body (Optional): A payload carrying user-submitted data, such as form inputs or login credentials.
+3. Server Processing: Upon receiving the message, the server parses the request, runs the necessary backend scripts or database lookups, and prepares the output.
+4. Returning the Response: The server sends a structured reply back to the client containing three parts:
+	• Status Code: A three-digit integer summarizing the outcome, such as 200 OK for success, 404 Not Found when a resource is missing, or 500 Internal Server Error when server execution fails.
+	• Headers: Metadata describing the returned package, specifying its format via Content-Type (such as text/html or application/json) alongside caching rules.
+	• Body: The requested content itself—such as HTML markup, CSS stylesheets, images, or JSON data—which the browser then renders.
+
+Observing HTTP Requests and Responses Using Browser Developer Tools
+
+Modern browsers include built-in diagnostic suites, such as Google Chrome DevTools and Firefox Developer Tools, that allow users to inspect live HTTP exchanges in real time.
+
+Step 1: Open the Network Panel
+
+1. Launch the browser and navigate to any webpage.
+2. Right-click anywhere on the document and select Inspect (or press F12 / Ctrl + Shift + I on Windows, Cmd + Option + I on Mac).
+3. Click the Network tab along the top toolbar of the Developer Tools panel.
+
+Step 2: Capture Live Traffic
+
+1. Reload the webpage (Ctrl + R or Cmd + R) while the Network panel remains open.
+2. Observe as rows populate sequentially in the network log—each row represents an individual HTTP transaction required to load the page, including the base HTML document, stylesheets, scripts, and images.
+
+Step 3: Inspect an HTTP Request and Response
+
+1. Click on the topmost entry in the list (typically the primary domain name or root HTML document).
+2. Examine the sub-tabs that open on the right to inspect the exchange:
+	• Headers: Displays the General routing summary (Request URL, Request Method, and Status Code) alongside the full Request Headers and Response Headers.
+	• Payload (or Request): Exposes query parameters appended to the URL (?key=value) or form data transmitted during a POST request.
+	• Preview / Response: Presents the raw data returned by the server, such as HTML source code or formatted JSON.
+	• Timing: Breaks down network latency in milliseconds, separating server wait time—measured as Time to First Byte (TTFB)—from content download duration.
+-->
