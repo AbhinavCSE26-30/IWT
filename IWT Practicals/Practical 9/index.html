@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Portal</title>
+</head>
+<body>
+
+  <table width="100%" bgcolor="lightblue" cellpadding="10">
+    <tr>
+      <td><b>COLLEGE STUDENT PORTAL</b></td>
+      <td align="right">
+        <a href="#profile">Profile</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#helpdesk">Helpdesk</a>
+      </td>
+    </tr>
+  </table>
+
+  <br>
+
+  <table width="100%" border="1" bgcolor="lightyellow" cellpadding="8">
+    <tr>
+      <td><b>System Message:</b> Welcome back! Mid-semester exam forms are now open.</td>
+    </tr>
+  </table>
+
+  <br>
+
+  <fieldset id="profile">
+    <legend><b>Student Profile</b></legend>
+    <p><b>Name:</b> Aman Sharma</p>
+    <p><b>Roll No:</b> 2026CSE12</p>
+    <p><b>Semester:</b> 1st Semester</p>
+
+    <button type="button">Download ID Card</button>
+    <button type="button">View Attendance</button>
+  </fieldset>
+
+  <br>
+
+  <fieldset id="courses">
+    <legend><b>Enrolled Courses</b></legend>
+    <ul>
+      <li>Introduction to Web Technologies</li>
+      <li>Programming Fundamentals</li>
+      <li>Applied Mathematics</li>
+    </ul>
+  </fieldset>
+
+  <br>
+
+  <fieldset id="helpdesk">
+    <legend><b>Student Query Form</b></legend>
+
+    <form action="#submitted">
+      <label for="issue">Issue Type:</label><br>
+      <select id="issue" name="issue" required>
+        <option value="">-- Select --</option>
+        <option value="attendance">Attendance Correction</option>
+        <option value="fees">Fee Receipt</option>
+        <option value="other">Other</option>
+      </select>
+      <br><br>
+
+      <label for="msg">Message:</label><br>
+      <textarea id="msg" name="msg" rows="3" cols="35" required></textarea>
+      <br><br>
+
+      <button type="submit">Submit Query</button>
+      <button type="reset">Clear</button>
+    </form>
+
+    <br>
+
+    <details id="submitted">
+      <summary><b>Click here to check submission status</b></summary>
+      <p>Your query has been recorded. The admin office will respond within 24 hours.</p>
+    </details>
+  </fieldset>
+</body>
+</html>
