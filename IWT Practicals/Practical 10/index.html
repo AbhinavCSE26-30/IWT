@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Portal</title>
+</head>
+<body>
+
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <img src="college-logo.png" alt="College Emblem" width="50" height="50">
+    <h1>College Student Portal</h1>
+    <nav aria-label="Main Menu">
+      <a href="#profile" accesskey="1">Profile</a> |
+      <a href="#courses" accesskey="2">Courses</a> |
+      <a href="#helpdesk" accesskey="3">Helpdesk</a>
+    </nav>
+    <hr>
+  </header>
+
+  <main id="main-content">
+
+    <section aria-label="System Notice">
+      <p role="status"><strong>System Message:</strong> Welcome back! Mid-semester exam forms are now open.</p>
+    </section>
+
+    <section id="profile">
+      <h2>Student Profile</h2>
+      <img src="student-photo.jpg" alt="Profile photo of Aman Sharma" width="100" height="100">
+      <p><strong>Name:</strong> Aman Sharma</p>
+      <p><strong>Roll No:</strong> 2026CSE12</p>
+      <p><strong>Semester:</strong> 1st Semester</p>
+
+      <button type="button">Download ID Card</button>
+      <button type="button">View Attendance</button>
+    </section>
+
+    <hr>
+
+    <section id="courses">
+      <h2>Enrolled Courses</h2>
+      <ul>
+        <li>Introduction to Web Technologies</li>
+        <li>Programming Fundamentals</li>
+        <li>Applied Mathematics</li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <section id="helpdesk">
+      <h2>Student Query Form</h2>
+
+      <form action="#submitted">
+        <fieldset>
+          <legend>Submit a Request</legend>
+
+          <label for="student-id">Student Roll Number (Required):</label><br>
+          <input type="text" id="student-id" name="student-id" value="2026CSE12" readonly aria-describedby="id-help"><br>
+          <small id="id-help">Your roll number is automatically filled.</small>
+          <br><br>
+
+          <label for="issue">Select Issue Type (Required):</label><br>
+          <select id="issue" name="issue" required aria-required="true">
+            <option value="">-- Choose an Option --</option>
+            <option value="attendance">Attendance Correction</option>
+            <option value="fees">Fee Receipt</option>
+            <option value="other">Other</option>
+          </select>
+          <br><br>
+
+          <label for="msg">Describe Your Query (Required):</label><br>
+          <textarea id="msg" name="msg" rows="3" cols="35" required aria-required="true"></textarea>
+          <br><br>
+
+          <button type="submit">Submit Query</button>
+          <button type="reset">Clear Form</button>
+        </fieldset>
+      </form>
+
+      <br>
+
+      <details id="submitted" role="region" aria-live="polite">
+        <summary>Check Submission Status</summary>
+        <p>Your query has been recorded. The admin office will respond within 24 hours.</p>
+      </details>
+    </section>
+
+  </main>
+
+  <footer>
+    <hr>
+    <p>Department of Computer Science</p>
+  </footer>
+
+</body>
+</html>
