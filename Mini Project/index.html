@@ -5,10 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Flashcards</title>
 
-  <!-- Favicon: put favicon.png in the same folder as this file -->
   <link rel="icon" type="image/png" href="favicon.png">
 
-  <!-- Bootstrap CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
   <style>
@@ -16,24 +14,18 @@
       background-color: #eef2f7;
       color: #1f2a44;
     }
-
-    /* Navbar */
     .navbar {
-      border-bottom: 3px solid #d64545;
+      border-bottom: 6px solid #d64545;
     }
 
     .nav-link:hover {
       color: #ffd84d;
     }
 
-    /* Intro at the top */
     .intro {
       padding: 50px 0 10px 0;
     }
 
-    /* Each subject section.
-       The top padding stops the sticky navbar from covering the heading
-       when you click a navbar link. */
     .subject {
       padding-top: 80px;
     }
@@ -43,7 +35,6 @@
       padding-bottom: 8px;
     }
 
-    /* Subtopic heading inside a subject */
     .subtopic {
       border-left: 5px solid #ffd84d;
       padding-left: 10px;
@@ -51,7 +42,6 @@
       font-size: 1.3rem;
     }
 
-    /* Flexbox container that holds the cards of one subtopic */
     .deck {
       display: flex;
       flex-wrap: wrap;
@@ -59,13 +49,11 @@
       margin-top: 15px;
     }
 
-    /* Outer box: it stays still and just sets the size */
     .flashcard {
       width: 260px;
       height: 160px;
     }
 
-    /* Inner box: this is the part that actually flips */
     .card-inner {
       position: relative;
       width: 100%;
@@ -78,7 +66,6 @@
       transform: rotateY(180deg);
     }
 
-    /* Common style for both sides */
     .front, .back {
       position: absolute;
       width: 100%;
@@ -113,7 +100,6 @@
       margin: 0;
     }
 
-    /* Footer */
     footer {
       background-color: #1f2a44;
       color: white;
@@ -121,18 +107,26 @@
       margin-top: 60px;
     }
 
-    /* Media query: on screens up to 600px wide (phones), cards fill the width */
     @media (max-width: 600px) {
       .flashcard {
         width: 100%;
       }
+    }
+
+        /* Checklist form */
+    .checklist fieldset {
+    background-color: white;
+    border-top: 6px solid #d64545;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    height: 100%;
     }
   </style>
 </head>
 
 <body>
 
-  <!-- Sticky navbar: sticky-top keeps it at the top while scrolling -->
   <nav class="navbar navbar-expand navbar-dark bg-dark sticky-top">
     <div class="container">
       <a class="navbar-brand" href="#top">Flashcards</a>
@@ -152,7 +146,6 @@
       <p class="lead">Pick a subject in the navbar. Hover over a card to see what's on the back.</p>
     </div>
 
-    <!-- ===================== FCS ===================== -->
     <section id="fcs" class="subject">
       <h2>FCS</h2>
       <p>Fundamentals of Computer Science</p>
@@ -206,23 +199,22 @@
       </div>
     </section>
 
-    <!-- ===================== IWT ===================== -->
     <section id="iwt" class="subject">
       <h2>IWT</h2>
-      <p>introduction to web technologies</p>
+      <p>Introduction to Web Technologies</p>
 
       <h3 class="subtopic">HTML 5</h3>
       <div class="deck">
         <div class="flashcard"><div class="card-inner">
-          <div class="front"><h4>semantic tag</h4></div>
+          <div class="front"><h4>Semantic tag</h4></div>
           <div class="back"><p>A semantic tag is an HTML element whose name describes the meaning of its content rather than just its layout.</p></div>
         </div></div>
         <div class="flashcard"><div class="card-inner">
-          <div class="front"><h4>non-semantic tag</h4></div>
+          <div class="front"><h4>Non-semantic tag</h4></div>
           <div class="back"><p>A non-semantic tag is a generic HTML container that groups content for styling or layout without describing what it means.</p></div>
         </div></div>
         <div class="flashcard"><div class="card-inner">
-          <div class="front"><h4>form tag</h4></div>
+          <div class="front"><h4>Form tag</h4></div>
           <div class="back"><p>An HTML form is a container of interactive controls that collects user data and submits it to a server or script.</p></div>
         </div></div>
       </div>
@@ -230,37 +222,36 @@
       <h3 class="subtopic">CSS</h3>
       <div class="deck">
         <div class="flashcard"><div class="card-inner">
-          <div class="front"><h4>css inline </h4></div>
-          <div class="back"><p>Inline CSS applies styles directly to a single HTML element using its style attribute overriding internal and external rules.</p></div>
+          <div class="front"><h4>Inline CSS</h4></div>
+          <div class="back"><p>Inline CSS applies styles directly to a single HTML element using its style attribute, overriding internal and external rules.</p></div>
         </div></div>
         <div class="flashcard"><div class="card-inner">
-          <div class="front"><h4>css internal</h4></div>
-          <div class="back"><p>Internal CSS defines styles for a single HTML page inside a style tag letting you reuse rules across that page without a separate stylesheet.</div>
+          <div class="front"><h4>Internal CSS</h4></div>
+          <div class="back"><p>Internal CSS defines styles for a single HTML page inside a style tag letting you reuse rules across that page without a separate stylesheet.</p></div>
         </div></div>
         <div class="flashcard"><div class="card-inner">
-          <div class="front"><h4>css external</h4></div>
-          <div class="back"><p>External CSS keeps styles in a separate .css file linked via , letting you share and cache one stylesheet across multiple pages.</p></div>
+          <div class="front"><h4>External CSS</h4></div>
+          <div class="back"><p>External CSS keeps styles in a separate .css file linked via a link tag, letting you share and cache one stylesheet across multiple pages.</p></div>
         </div></div>
       </div>
 
-      <h3 class="subtopic">BOOTSTRAP</h3>
+      <h3 class="subtopic">Bootstrap</h3>
       <div class="deck">
         <div class="flashcard"><div class="card-inner">
-          <div class="front"><h4>container</h4></div>
+          <div class="front"><h4>Container</h4></div>
           <div class="back"><p>Bootstrap containers are layout wrappers that center and horizontally pad content while controlling its max-width across screen sizes.</p></div>
         </div></div>
         <div class="flashcard"><div class="card-inner">
-          <div class="front"><h4>grid system </h4></div>
-          <div class="back"><p>The Bootstrap grid is a responsive 12-column flexbox layout system that uses containers classes to align content across screen sizes.</p></div>
+          <div class="front"><h4>Grid System</h4></div>
+          <div class="back"><p><p>The Bootstrap grid is a responsive 12-column flexbox layout system that uses containers, rows and columns to align content across screen sizes.</p></p></div>
         </div></div>
         <div class="flashcard"><div class="card-inner">
-          <div class="front"><h4>responsive grid layout</h4></div>
+          <div class="front"><h4>Responsive Grid Layout</h4></div>
           <div class="back"><p>A responsive grid layout arranges content into rows and columns that automatically resize, wrap, or reorder to fit different screen widths without horizontal scrolling.</p></div>
         </div></div>
       </div>
     </section>
 
-    <!-- ===================== LAC ===================== -->
     <section id="lac" class="subject">
       <h2>LAC</h2>
       <p>Linear Algebra and Calculus</p>
@@ -276,7 +267,7 @@
           <div class="back"><p>A function is differentiable at a point if it has a tangent plane at that point.</p></div>
         </div></div>
         <div class="flashcard"><div class="card-inner">
-          <div class="front"><h4> Implicit Function Theorem</h4></div>
+          <div class="front"><h4>Implicit Function Theorem</h4></div>
           <div class="back"><p>Where the y-partial is non-zero, F(x, y) = 0 locally defines y as a smooth function of x.</p></div>
         </div></div>
       </div>
@@ -297,7 +288,7 @@
         </div></div>
       </div>
 
-      <h3 class="subtopic">Subtopic 3</h3>
+      <h3 class="subtopic">Multiple Integrals</h3>
       <div class="deck">
         <div class="flashcard"><div class="card-inner">
           <div class="front"><h4>Double Integrals</h4></div>
@@ -314,7 +305,6 @@
       </div>
     </section>
 
-    <!-- ===================== SPC ===================== -->
     <section id="spc" class="subject">
       <h2>SPC</h2>
       <p>Structured Programming Concepts</p>
@@ -326,7 +316,7 @@
           <div class="back"><p>Runs different code blocks based on a condition. Syntax: if (cond) { } else { }</p></div>
         </div></div>
         <div class="flashcard"><div class="card-inner">
-          <div class="front"><h4>switch statement</h4></div>
+          <div class="front"><h4>Switch statement</h4></div>
           <div class="back"><p>Matches a variable against constant cases. Syntax: switch (var) { case 1: break; default: }</p></div>
         </div></div>
         <div class="flashcard"><div class="card-inner">
@@ -365,6 +355,97 @@
           <div class="front"><h4>Character array (strings)</h4></div>
           <div class="back"><p>Stores text as a sequence of characters ending with a null terminator (\0). Syntax: char str[] = "Hello";</p></div>
         </div></div>
+
+
+    <section id="checklist" class="subject">
+      <h2>Checklist</h2>
+      <p>Tick the topics you have already covered.</p>
+
+      <form class="checklist">
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-3">
+            <fieldset>
+              <legend class="h5">FCS</legend>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="fcs-linux" name="fcs" value="linux">
+                <label class="form-check-label" for="fcs-linux">Linux</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="fcs-git" name="fcs" value="git">
+                <label class="form-check-label" for="fcs-git">Git</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="fcs-cloud" name="fcs" value="cloud">
+                <label class="form-check-label" for="fcs-cloud">Cloud</label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <fieldset>
+              <legend class="h5">IWT</legend>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="iwt-html" name="iwt" value="html5">
+                <label class="form-check-label" for="iwt-html">HTML 5</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="iwt-css" name="iwt" value="css">
+                <label class="form-check-label" for="iwt-css">CSS</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="iwt-bootstrap" name="iwt" value="bootstrap">
+                <label class="form-check-label" for="iwt-bootstrap">Bootstrap</label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <fieldset>
+              <legend class="h5">LAC</legend>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="lac-partial" name="lac" value="partial-differentiation">
+                <label class="form-check-label" for="lac-partial">Partial Differentiation</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="lac-matrices" name="lac" value="matrices">
+                <label class="form-check-label" for="lac-matrices">Matrices</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="lac-integrals" name="lac" value="multiple-integrals">
+                <label class="form-check-label" for="lac-integrals">Multiple Integrals</label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <fieldset>
+              <legend class="h5">SPC</legend>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="spc-conditional" name="spc" value="conditional">
+                <label class="form-check-label" for="spc-conditional">Conditional Statements</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="spc-iterative" name="spc" value="iterative">
+                <label class="form-check-label" for="spc-iterative">Iterative Statements</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="spc-arrays" name="spc" value="arrays">
+                <label class="form-check-label" for="spc-arrays">Arrays</label>
+              </div>
+            </fieldset>
+          </div>
+
+        </div>
+
+        <div class="mt-4">
+          <!-- type="button" means this button does nothing (no backend yet) -->
+          <button type="button" class="btn btn-dark">Save progress</button>
+          <!-- type="reset" really works: it unticks every checkbox, no JavaScript needed -->
+          <button type="reset" class="btn btn-outline-dark">Clear all</button>
+        </div>
+      </form>
+    </section>
       </div>
     </section>
 
